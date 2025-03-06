@@ -6,11 +6,11 @@ Planned functionality:
 
 Web Admin - Configurable settings
 
-1) Master Card ID
-2) Test mode (local file buffer)
-3) Remote log endpoint (POST URL, API key)\
-
-
+1) AP SSID
+2) Wifi SSID
+3) Master Card ID
+4) Test mode (local file buffer)
+5) Remote log endpoint (POST URL, API key)
 
 
 ## Basic Usage
