@@ -9,6 +9,7 @@ Web Admin - Configurable settings
 1) AP SSID
 2) Wifi SSID
 3) Master Card ID
+4) Switch sides (Door 1 vs 2)
 4) Test mode (local file buffer)
 5) Remote log endpoint (POST URL, API key)
 
