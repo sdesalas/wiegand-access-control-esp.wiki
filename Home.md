@@ -21,6 +21,15 @@ QR CODE: -> PDF with instructions
 - Every 15 minutes (configurable) a HTTP POST request is made 
 - If successful 200 -> clears local log file
 
+Log types
+
+- Access Granted (time, card nick, door #)
+- Access Denied (time, card nick, door #)
+- Restart
+- Master Mode enter (ADD / REMOVE / RESET)
+- Master Mode ADD / REMOVE single card
+- Master Mode exit
+
 ## Basic Usage
 
 When Master Card is tapped 1 time: ADD MODE
