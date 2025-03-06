@@ -20,7 +20,7 @@ QR CODE: -> PDF with instructions
 - Local log file (TF card) accumulates entries with `millis()` timestamp
 - Every 15 minutes (configurable) a HTTP PUT request is made 
 - Log file rotates after 10K lines or when restarting (max ~500KB)
-- No limit to log files (reset device deletes the logs)
+- 10 log files. SD Card support?. No limit to log files (reset device deletes the logs)
 
 
 Log types
