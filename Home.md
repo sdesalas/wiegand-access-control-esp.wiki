@@ -15,6 +15,11 @@ Web Admin - Configurable settings
 
 QR CODE: -> PDF with instructions
 
+## Logging
+
+- Local log file (TF card) accumulates entries with `millis()` timestamp
+- Every 15 minutes (configurable) a HTTP POST request is made 
+- If successful 200 -> clears local log file
 
 ## Basic Usage
 
