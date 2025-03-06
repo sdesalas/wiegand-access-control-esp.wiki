@@ -1,7 +1,15 @@
 Planned functionality:
 
-1) Master Card (ID configurable via Web GUI)
-2) Access Log (Timestamps are tricky!) 
+1) Master Card (ID configurable via Web Admin GUI)
+2) Access Log (Local file buffer using `millis()` timestamp and sent to server)
+3) Web UI redirecting to remote access log.
+
+Web Admin - Configurable settings
+
+1) Master Card ID
+2) Test mode (local file buffer)
+3) Remote log endpoint (POST URL, API key)
+
 
 When Master Card is tapped 1 time: ADD MODE
 
