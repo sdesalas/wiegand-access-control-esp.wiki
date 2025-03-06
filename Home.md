@@ -12,6 +12,8 @@ Web Admin - Configurable settings
 4) Test mode (local file buffer)
 5) Remote log endpoint (POST URL, API key)
 
+QR CODE: -> PDF with instructions
+
 
 ## Basic Usage
 
