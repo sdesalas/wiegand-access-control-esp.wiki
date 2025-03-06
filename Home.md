@@ -18,8 +18,10 @@ QR CODE: -> PDF with instructions
 ## Logging
 
 - Local log file (TF card) accumulates entries with `millis()` timestamp
-- Every 15 minutes (configurable) a HTTP POST request is made 
-- If successful 200 -> clears local log file
+- Every 15 minutes (configurable) a HTTP PUT request is made 
+- Log file rotates after 10K lines or when restarting (max ~500KB)
+- Up to 100 files before deleting (~25Mb)
+
 
 Log types
 
