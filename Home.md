@@ -8,8 +8,12 @@ Web Admin - Configurable settings
 
 1) Master Card ID
 2) Test mode (local file buffer)
-3) Remote log endpoint (POST URL, API key)
+3) Remote log endpoint (POST URL, API key)\
 
+
+
+
+## Basic Usage
 
 When Master Card is tapped 1 time: ADD MODE
 
