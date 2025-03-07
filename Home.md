@@ -51,7 +51,7 @@ QR CODE: -> PDF with instructions
 
 ## Logging
 
-- Local log file (TF card) accumulates entries with `millis()` timestamp
+- Local log file (inbuilt memory) accumulates entries with `millis()` timestamp
 - Every 15 minutes (configurable) a HTTP PUT request is made 
 - Log file rotates after 1K lines (max ~40KB)
 - 10 log files.
