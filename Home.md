@@ -1,7 +1,7 @@
 Planned functionality:
 
 1) Master Card (ID configurable via Web Admin GUI)
-2) Access Log (Local file buffer using `millis()` timestamp and sent to server)
+2) Access Log
 3) Web UI redirecting to remote access log.
 
 Web Admin - Configurable settings
