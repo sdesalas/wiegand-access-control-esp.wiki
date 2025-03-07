@@ -18,9 +18,8 @@ QR CODE: -> PDF with instructions
 
 #### When Controller is Reset: `MASTER MODE`
 
+- SLAVE LED ON
 - First card tapped is Master Card (short beep)
-- Any additional cards are given entry access (short beep)
-- Tap Master Card to exit (3 minute timeout)
 - Buzzer 3 SHORT beep + SLAVE LED OFF
 
 #### When Master Card is tapped 1 time: `ADD MODE`
