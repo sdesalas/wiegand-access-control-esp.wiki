@@ -37,6 +37,10 @@ Log types
 When Controller is Reset: MASTER MODE
 
 - First card tapped is Master Card
+- Admin UI (AP Mode - SSID+password)
+- Fill in Wifi SSID+Password 
+- If no wifi/ntp: use LOCAL mode timestamps
+- Fill in telemetry 
 
 When Master Card is tapped 1 time: ADD MODE
 
