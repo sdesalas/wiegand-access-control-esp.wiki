@@ -21,6 +21,7 @@ QR CODE: -> PDF with instructions
 - SLAVE LED FLASHING
 - First card tapped is Master Card (short beep)
 - Buzzer 3 SHORT beep + SLAVE LED OFF
+- No Timeout, will keep waiting
 
 #### When Master Card is tapped 1 time: `ADD MODE`
 
