@@ -18,9 +18,11 @@ QR CODE: -> PDF with instructions
 
 #### When Controller is Reset: `MASTER MODE`
 
-- First card tapped is Master Card
+- First card tapped is Master Card (short beep)
+- Any additional cards are given entry access (short beep)
 - Admin UI (AP Mode - SSID+password)
 - Tap Master Card to exit (30s timeout)
+- Buzzer 3 SHORT beep + SLAVE LED OFF
 
 #### When Master Card is tapped 1 time: `ADD MODE`
 
