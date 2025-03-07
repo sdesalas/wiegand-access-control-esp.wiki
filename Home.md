@@ -20,8 +20,7 @@ QR CODE: -> PDF with instructions
 
 - First card tapped is Master Card
 - Admin UI (AP Mode - SSID+password)
-- Fill in Wifi SSID+Password 
-- Fill in telemetry 
+- Tap Master Card to exit (30s timeout)
 
 #### When Master Card is tapped 1 time: `ADD MODE`
 
