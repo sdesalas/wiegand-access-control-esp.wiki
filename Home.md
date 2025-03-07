@@ -14,6 +14,37 @@ Web Admin - Configurable settings
 5) Remote log endpoint (POST URL, API key)
 
 QR CODE: -> PDF with instructions
+## Basic Usage
+
+When Controller is Reset: MASTER MODE
+
+- First card tapped is Master Card
+- Admin UI (AP Mode - SSID+password)
+- Fill in Wifi SSID+Password 
+- Fill in telemetry 
+
+When Master Card is tapped 1 time: ADD MODE
+
+- Buzzer 1 LONG beep + SLAVE LED ON
+- Any additional card tapped is given entry access (short beep)
+- Tap Master Card to exit (30s timeout)
+- Buzzer 3 SHORT beep + SLAVE LED OFF
+
+When Master Card is tapped 2 times: DELETE MODE
+
+- Buzzer 2 LONG beep + SLAVE LED ON
+- Any additional card tapped is removed entry access (2x short beep)
+- Tap Master Card to exit (30s timeout)
+- Buzzer 3 SHORT beeps + SLAVE LED OFF
+
+When Master Card is tapped 3 times: RESET MODE
+
+- Buzzer 3 LONG beep + SLAVE LED ON
+- All cards are removed
+- Any additional card tapped is given entry access (short beep)
+- Tap Master Card to exit (30s timeout)
+- Buzzer 3 SHORT beep + SLAVE LED OFF
+
 
 ## Logging
 
@@ -55,33 +86,3 @@ Log types
 - Master Mode ADD / REMOVE single card
 - Master Mode exit
 
-## Basic Usage
-
-When Controller is Reset: MASTER MODE
-
-- First card tapped is Master Card
-- Admin UI (AP Mode - SSID+password)
-- Fill in Wifi SSID+Password 
-- Fill in telemetry 
-
-When Master Card is tapped 1 time: ADD MODE
-
-- Buzzer 1 LONG beep + SLAVE LED ON
-- Any additional card tapped is given entry access (short beep)
-- Tap Master Card to exit (30s timeout)
-- Buzzer 3 SHORT beep + SLAVE LED OFF
-
-When Master Card is tapped 2 times: DELETE MODE
-
-- Buzzer 2 LONG beep + SLAVE LED ON
-- Any additional card tapped is removed entry access (2x short beep)
-- Tap Master Card to exit (30s timeout)
-- Buzzer 3 SHORT beeps + SLAVE LED OFF
-
-When Master Card is tapped 3 times: RESET MODE
-
-- Buzzer 3 LONG beep + SLAVE LED ON
-- All cards are removed
-- Any additional card tapped is given entry access (short beep)
-- Tap Master Card to exit (30s timeout)
-- Buzzer 3 SHORT beep + SLAVE LED OFF
