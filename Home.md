@@ -34,6 +34,10 @@ Log types
 
 ## Basic Usage
 
+When Controller is Reset: MASTER MODE
+
+- First card tapped is Master Card
+
 When Master Card is tapped 1 time: ADD MODE
 
 - Buzzer 1 LONG beep + SLAVE LED ON
